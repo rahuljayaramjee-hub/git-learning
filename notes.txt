@@ -1,1 +1,2 @@
 learning git step by step 
+with ubuntu terminal pushing git origin main to my github
